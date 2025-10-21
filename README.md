@@ -1,0 +1,2 @@
+# Palvelintenhallinta
+Kotitehtävät palvelintenhallinta kurssille
